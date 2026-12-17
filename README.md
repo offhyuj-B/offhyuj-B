@@ -3,7 +3,7 @@
   <img src="./banner-topo.png" alt="DANILO BRAMBILLA" width="100%" />
 </p>
 
-<!-- BARRA DE STATUS MINIMALISTA -->
+<!-- BARRA DE STATUS -->
 <p align="center">
   <img src="https://img.shields.io/badge/SYS-ONLINE-FF1E38?style=flat-square&labelColor=0D090A" />
   <img src="https://img.shields.io/badge/LOC-SUZANO%2C%20SP-1A090D?style=flat-square&labelColor=0D090A" />
@@ -14,20 +14,21 @@
 
 ### `// SYSTEM_DOSSIER`
 
-```diff
-- operator: "Danilo Brambilla"
-- role:     "System Developer & Automation Specialist"
+```text
+OPERATOR : Danilo Brambilla
+ROLE     : System Developer & Automation Specialist
+LOCATION : Suzano, SP - Brazil
 
-  focus:
-  - End-to-end software & workflow automation
-  - Clean architecture, modular code & scalable APIs
-  - Turning manual operations into autonomous pipelines
+FOCUS
+- End-to-end software & workflow automation
+- Clean architecture, modular code & scalable APIs
+- Turning manual operations into autonomous pipelines
 
-- core_domains:
-  automation_cloud: [ "Python", "n8n", "Bots", "Webhooks", "AWS" ]
-  systems_desktop:  [ "C#", ".NET", "WPF", "VoIP / URA" ]
-  web_interfaces:   [ "React", "REST APIs", "Responsive UI" ]
-  data_infra:       [ "SQL", "Data Pipelines", "Dashboards", "Git" ]
+CORE DOMAINS
+- Automation & Cloud : Python, n8n, Bots, Webhooks, AWS
+- Systems & Desktop  : C#, .NET, WPF, VoIP / URA
+- Web Interfaces     : React, REST APIs, Responsive UI
+- Data & Infra       : SQL, Data Pipelines, Dashboards, Git
 ```
 
 ---
