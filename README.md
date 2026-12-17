@@ -12,26 +12,27 @@
 
 ---
 
-### `// 01. SYSTEM_DOSSIER`
+### `// SYSTEM_DOSSIER`
 
-```yaml
-operator: "Danilo Brambilla"
-role: "System Developer & Automation Specialist"
-focus:
-  - "End-to-end software & workflow automation"
-  - "Clean architecture, modular code & scalable APIs"
-  - "Turning manual operations into autonomous pipelines"
+```diff
+- operator: "Danilo Brambilla"
+- role:     "System Developer & Automation Specialist"
 
-core_domains:
-  automation_cloud: ["Python", "n8n", "Bots", "Webhooks", "AWS"]
-  systems_desktop:  ["C#", ".NET", "WPF", "VoIP / URA"]
-  web_interfaces:   ["React", "REST APIs", "Responsive UI"]
-  data_infra:       ["SQL", "Data Pipelines", "Dashboards", "Git"]
+  focus:
+  - End-to-end software & workflow automation
+  - Clean architecture, modular code & scalable APIs
+  - Turning manual operations into autonomous pipelines
+
+- core_domains:
+  automation_cloud: [ "Python", "n8n", "Bots", "Webhooks", "AWS" ]
+  systems_desktop:  [ "C#", ".NET", "WPF", "VoIP / URA" ]
+  web_interfaces:   [ "React", "REST APIs", "Responsive UI" ]
+  data_infra:       [ "SQL", "Data Pipelines", "Dashboards", "Git" ]
 ```
 
 ---
 
-### `// 02. RUNTIME_TELEMETRY`
+### `// RUNTIME_TELEMETRY`
 
 <p align="center">
   <img src="./cyber-stats.svg" alt="Cyberpunk Skill Radar & GitHub Stats" width="100%" />
@@ -46,7 +47,7 @@ core_domains:
 
 ---
 
-### `// 03. ARSENAL_&_STACK`
+### `// ARSENAL_&_STACK`
 
 <p align="center">
   <img src="https://img.shields.io/badge/PYTHON-070506?style=flat-square&logo=python&logoColor=FF1E38" />
@@ -70,7 +71,7 @@ core_domains:
 
 ---
 
-### `// 04. ESTABLISH_CONNECTION`
+### `// ESTABLISH_CONNECTION`
 
 <p align="center">
   <a href="https://www.linkedin.com/in/danilobrambilla" target="_blank">
