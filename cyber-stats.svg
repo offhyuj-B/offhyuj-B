@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="440" viewBox="0 0 850 440">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FF1E38" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="850" height="440" fill="#070506"/>
+  <rect width="850" height="440" fill="url(#scanlines)"/>
+  <rect x="2" y="2" width="846" height="436" fill="none" stroke="#2B0B11" stroke-width="2"/>
+
+  <rect x="16" y="16" width="398" height="306" fill="#0C0708" stroke="#FF1E38" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M16 32 L16 16 L32 16 M398 16 L414 16 L414 32 M16 306 L16 322 L32 322 M398 322 L414 322 L414 306" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="32" y="42" fill="#FF1E38" font-size="13" font-weight="bold" font-family="monospace">// RADAR DE LINGUAGENS</text>
+  <text x="398" y="42" fill="#737373" font-size="10" text-anchor="end" font-family="monospace">[SKILL_RADAR]</text>
+
+  <polygon points="215.0,159.0 234.0,178.0 215.0,197.0 196.0,178.0" fill="none" stroke="#4D121D" stroke-width="1"/><polygon points="215.0,140.0 253.0,178.0 215.0,216.0 177.0,178.0" fill="none" stroke="#4D121D" stroke-width="1"/><polygon points="215.0,121.0 272.0,178.0 215.0,235.0 158.0,178.0" fill="none" stroke="#4D121D" stroke-width="1"/><polygon points="215.0,102.0 291.0,178.0 215.0,254.0 139.0,178.0" fill="none" stroke="#7A1828" stroke-width="1"/>
+  <line x1="215" y1="178" x2="215.0" y2="102.0" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="291.0" y2="178.0" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="215.0" y2="254.0" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="139.0" y2="178.0" stroke="#3D0F18" stroke-width="1"/>
+  <polygon points="215.0,102.0 266.0,178.0 215.0,184.1 208.9,178.0" fill="#FF1E38" fill-opacity="0.28" stroke="#FF1E38" stroke-width="2.2" filter="url(#glow)"/>
+  <circle cx="215.0" cy="102.0" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="266.0" cy="178.0" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="215.0" cy="184.1" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="208.9" cy="178.0" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/>
+  <text x="215.0" y="80.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="middle" font-family="monospace">C#</text><text x="309.0" y="182.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="start" font-family="monospace">PYTHON</text><text x="215.0" y="282.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="middle" font-family="monospace">TYPESCRIPT</text><text x="121.0" y="182.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="end" font-family="monospace">SQL</text>
+
+  <text x="32" y="308" fill="#7A7A7A" font-size="10" font-family="monospace">Proporcao por linguagem // escala raiz quadrada</text>
+
+  <rect x="430" y="16" width="404" height="306" fill="#0C0708" stroke="#FF1E38" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M430 32 L430 16 L446 16 M818 16 L834 16 L834 32 M430 306 L430 322 L446 322 M818 322 L834 322 L834 306" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="448" y="42" fill="#FF1E38" font-size="13" font-weight="bold" font-family="monospace">// PRINCIPAIS LINGUAGENS</text>
+  <text x="816" y="42" fill="#737373" font-size="10" text-anchor="end" font-family="monospace">[LIVE_DATA]</text>
+
+  <rect x="448" y="60" width="368" height="7" fill="#1A090D"/>
+  <rect x="448.0" y="60" width="267.4" height="7" fill="#FF1E38"/><rect x="715.4" y="60" width="100.6" height="7" fill="#FFFFFF"/>
+  
+        <rect x="448" y="89" width="8" height="8" fill="#FF1E38"/>
+        <text x="463" y="98" fill="#F2F2F2" font-size="12" font-weight="bold" font-family="monospace">C#</text>
+        <text x="816" y="98" fill="#FF1E38" font-size="12" font-weight="bold" text-anchor="end" font-family="monospace">73%</text>
+        <rect x="448" y="106" width="368" height="6" fill="#1A090D"/>
+        <rect x="448" y="106" width="267.4" height="6" fill="#FF1E38"/>
+        
+        <rect x="448" y="128" width="8" height="8" fill="#FFFFFF"/>
+        <text x="463" y="137" fill="#F2F2F2" font-size="12" font-weight="bold" font-family="monospace">PYTHON</text>
+        <text x="816" y="137" fill="#FF1E38" font-size="12" font-weight="bold" text-anchor="end" font-family="monospace">27%</text>
+        <rect x="448" y="145" width="368" height="6" fill="#1A090D"/>
+        <rect x="448" y="145" width="100.6" height="6" fill="#FFFFFF"/>
+        
+
+  <text x="448" y="308" fill="#7A7A7A" font-size="10" font-family="monospace">ATUALIZADO EM 2026-12-17 // AUTO-SYNC</text>
+
+  <rect x="16" y="336" width="818" height="88" fill="#0C0708" stroke="#FF1E38" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M16 352 L16 336 L32 336 M818 336 L834 336 L834 352 M16 408 L16 424 L32 424 M818 424 L834 424 L834 408" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+
+  <line x1="220" y1="350" x2="220" y2="410" stroke="#2E0C12" stroke-width="1"/>
+  <line x1="425" y1="350" x2="425" y2="410" stroke="#2E0C12" stroke-width="1"/>
+  <line x1="630" y1="350" x2="630" y2="410" stroke="#2E0C12" stroke-width="1"/>
+
+  <text x="38" y="364" fill="#9E9E9E" font-size="11" font-family="monospace">REPOSITORIOS</text>
+  <text x="38" y="402" fill="#FFFFFF" font-size="26" font-weight="bold" font-family="monospace">02</text>
+
+  <text x="242" y="364" fill="#9E9E9E" font-size="11" font-family="monospace">COMMITS (ULTIMO ANO)</text>
+  <text x="242" y="402" fill="#FF1E38" font-size="26" font-weight="bold" font-family="monospace">31</text>
+
+  <text x="447" y="364" fill="#9E9E9E" font-size="11" font-family="monospace">PULL REQUESTS</text>
+  <text x="447" y="402" fill="#FFFFFF" font-size="26" font-weight="bold" font-family="monospace">00</text>
+
+  <text x="652" y="364" fill="#9E9E9E" font-size="11" font-family="monospace">ESTRELAS RECEBIDAS</text>
+  <text x="652" y="402" fill="#FF1E38" font-size="26" font-weight="bold" font-family="monospace">00</text>
+</svg>
