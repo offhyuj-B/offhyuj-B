@@ -14,7 +14,7 @@
 <!-- SEÇÃO PRINCIPAL + TELEMETRIA EM DUAS COLUNAS -->
 <table>
   <tr>
-    <td width="60%" valign="top">
+    <td width="55%" valign="top">
       <h3>⚡ // About Me</h3>
       <p>
         I build <b>end-to-end software and automation systems</b> — from desktop and web applications to API integrations, bots, cloud infrastructure, and data pipelines.
@@ -28,13 +28,13 @@
       <hr style="border-color: #FF1E38;" />
       <h3>🛠️ // Core Domains</h3>
       <ul>
-        <li><b>Automation & Cloud:</b> Python, n8n, Bots, Webhooks, AWS</li>
-        <li><b>Systems & Desktop:</b> C#, .NET, WPF, VoIP / URA</li>
-        <li><b>Web & APIs:</b> React, REST APIs, Responsive UI</li>
-        <li><b>Data & Infra:</b> SQL, Data Analysis, Dashboards, Git</li>
+        <li><b>Automation &amp; Cloud:</b> Python, n8n, Bots, Webhooks, AWS</li>
+        <li><b>Systems &amp; Desktop:</b> C#, .NET, WPF, VoIP / URA</li>
+        <li><b>Web &amp; APIs:</b> React, REST APIs, Responsive UI</li>
+        <li><b>Data &amp; Infra:</b> SQL, Data Analysis, Dashboards, Git</li>
       </ul>
     </td>
-    <td width="40%" valign="top" align="center">
+    <td width="45%" valign="top" align="center">
       <img src="./cyber-telemetry.png" width="100%" alt="System Telemetry" />
     </td>
   </tr>
@@ -42,9 +42,9 @@
 
 <br/>
 
-<!-- DIVISÓRIA CENTRAL DE ALERTA -->
+<!-- DIVISÓRIA CENTRAL (PESSOA CONECTADA) -->
 <p align="center">
-  <img src="./cyber-divider.png" width="100%" alt="Warning Divider" />
+  <img src="./cyber-divider.png" width="100%" alt="Cyberpunk Core Connection" />
 </p>
 
 <br/>
@@ -65,9 +65,9 @@
 
 <br/>
 
-<!-- FAIXA DE RODAPÉ -->
+<!-- FAIXA DE RODAPÉ (ENXAME DE OLHOS) -->
 <p align="center">
-  <img src="./cyber-footer.png" width="100%" alt="System Collapse Footer" />
+  <img src="./cyber-footer.png" width="100%" alt="Cyberpunk Watcher Grid" />
 </p>
 
 <br/>
