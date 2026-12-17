@@ -1,3 +1,4 @@
+<!-- BANNER DO TOPO -->
 <p align="center">
   <img src="./banner-topo.png" alt="DANILO BRAMBILLA" width="100%" />
 </p>
@@ -10,10 +11,11 @@
 
 <br/>
 
+<!-- SEÇÃO PRINCIPAL + TELEMETRIA EM DUAS COLUNAS -->
 <table>
   <tr>
-    <td width="55%" valign="top">
-      <h3>// About Me</h3>
+    <td width="60%" valign="top">
+      <h3>⚡ // About Me</h3>
       <p>
         I build <b>end-to-end software and automation systems</b> — from desktop and web applications to API integrations, bots, cloud infrastructure, and data pipelines.
       </p>
@@ -23,9 +25,8 @@
       <p>
         <b>Based in:</b> Suzano, SP — Brazil
       </p>
-    </td>
-    <td width="45%" valign="top">
-      <h3>// Core Domains</h3>
+      <hr style="border-color: #FF1E38;" />
+      <h3>🛠️ // Core Domains</h3>
       <ul>
         <li><b>Automation & Cloud:</b> Python, n8n, Bots, Webhooks, AWS</li>
         <li><b>Systems & Desktop:</b> C#, .NET, WPF, VoIP / URA</li>
@@ -33,11 +34,22 @@
         <li><b>Data & Infra:</b> SQL, Data Analysis, Dashboards, Git</li>
       </ul>
     </td>
+    <td width="40%" valign="top" align="center">
+      <img src="./cyber-telemetry.png" width="100%" alt="System Telemetry" />
+    </td>
   </tr>
 </table>
 
 <br/>
 
+<!-- DIVISÓRIA CENTRAL DE ALERTA -->
+<p align="center">
+  <img src="./cyber-divider.png" width="100%" alt="Warning Divider" />
+</p>
+
+<br/>
+
+<!-- TECH STACK -->
 <h3 align="center">// Tech Stack</h3>
 
 <p align="center">
@@ -53,7 +65,15 @@
 
 <br/>
 
-<h3 align="center">// Connect</h3>
+<!-- FAIXA DE RODAPÉ -->
+<p align="center">
+  <img src="./cyber-footer.png" width="100%" alt="System Collapse Footer" />
+</p>
+
+<br/>
+
+<!-- LINKS DE CONTATO -->
+<h3 align="center">// Establish Connection</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/danilobrambilla" target="_blank">
@@ -65,4 +85,8 @@
   <a href="https://github.com/offhyuj-B" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-0D090A?style=for-the-badge&logo=github&logoColor=FF1E38" />
   </a>
+</p>
+
+<p align="center">
+  <code>[SYSTEM_RUNNING_OK // v2.026]</code>
 </p>
