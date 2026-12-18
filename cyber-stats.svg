@@ -21,11 +21,11 @@
   <text x="32" y="42" fill="#FF1E38" font-size="13" font-weight="bold" font-family="monospace">// RADAR DE LINGUAGENS</text>
   <text x="398" y="42" fill="#737373" font-size="10" text-anchor="end" font-family="monospace">[SKILL_RADAR]</text>
 
-  <polygon points="215.0,159.0 234.0,178.0 215.0,197.0 196.0,178.0" fill="none" stroke="#4D121D" stroke-width="1"/><polygon points="215.0,140.0 253.0,178.0 215.0,216.0 177.0,178.0" fill="none" stroke="#4D121D" stroke-width="1"/><polygon points="215.0,121.0 272.0,178.0 215.0,235.0 158.0,178.0" fill="none" stroke="#4D121D" stroke-width="1"/><polygon points="215.0,102.0 291.0,178.0 215.0,254.0 139.0,178.0" fill="none" stroke="#7A1828" stroke-width="1"/>
-  <line x1="215" y1="178" x2="215.0" y2="102.0" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="291.0" y2="178.0" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="215.0" y2="254.0" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="139.0" y2="178.0" stroke="#3D0F18" stroke-width="1"/>
-  <polygon points="215.0,102.0 266.0,178.0 215.0,184.1 208.9,178.0" fill="#FF1E38" fill-opacity="0.28" stroke="#FF1E38" stroke-width="2.2" filter="url(#glow)"/>
-  <circle cx="215.0" cy="102.0" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="266.0" cy="178.0" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="215.0" cy="184.1" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="208.9" cy="178.0" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/>
-  <text x="215.0" y="80.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="middle" font-family="monospace">C#</text><text x="309.0" y="182.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="start" font-family="monospace">PYTHON</text><text x="215.0" y="282.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="middle" font-family="monospace">TYPESCRIPT</text><text x="121.0" y="182.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="end" font-family="monospace">SQL</text>
+  <polygon points="215.0,159.0 233.1,172.1 226.2,193.4 203.8,193.4 196.9,172.1" fill="none" stroke="#4D121D" stroke-width="1"/><polygon points="215.0,140.0 251.1,166.3 237.3,208.7 192.7,208.7 178.9,166.3" fill="none" stroke="#4D121D" stroke-width="1"/><polygon points="215.0,121.0 269.2,160.4 248.5,224.1 181.5,224.1 160.8,160.4" fill="none" stroke="#4D121D" stroke-width="1"/><polygon points="215.0,102.0 287.3,154.5 259.7,239.5 170.3,239.5 142.7,154.5" fill="none" stroke="#7A1828" stroke-width="1"/>
+  <line x1="215" y1="178" x2="215.0" y2="102.0" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="287.3" y2="154.5" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="259.7" y2="239.5" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="170.3" y2="239.5" stroke="#3D0F18" stroke-width="1"/><line x1="215" y1="178" x2="142.7" y2="154.5" stroke="#3D0F18" stroke-width="1"/>
+  <polygon points="215.0,102.0 285.0,155.3 235.1,205.6 199.2,199.7 191.2,170.3" fill="#FF1E38" fill-opacity="0.28" stroke="#FF1E38" stroke-width="2.2" filter="url(#glow)"/>
+  <circle cx="215.0" cy="102.0" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="285.0" cy="155.3" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="235.1" cy="205.6" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="199.2" cy="199.7" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/><circle cx="191.2" cy="170.3" r="3.5" fill="#FFFFFF" stroke="#FF1E38" stroke-width="2"/>
+  <text x="215.0" y="80.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="middle" font-family="monospace">TYPESCRIPT</text><text x="304.4" y="153.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="start" font-family="monospace">HTML</text><text x="270.3" y="258.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="start" font-family="monospace">C#</text><text x="159.7" y="258.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="end" font-family="monospace">PLPGSQL</text><text x="125.6" y="153.0" fill="#E6E6E6" font-size="11" font-weight="bold" text-anchor="end" font-family="monospace">PYTHON</text>
 
   <text x="32" y="308" fill="#7A7A7A" font-size="10" font-family="monospace">Proporcao por linguagem // escala raiz quadrada</text>
 
@@ -35,22 +35,40 @@
   <text x="816" y="42" fill="#737373" font-size="10" text-anchor="end" font-family="monospace">[LIVE_DATA]</text>
 
   <rect x="448" y="60" width="368" height="7" fill="#1A090D"/>
-  <rect x="448.0" y="60" width="267.4" height="7" fill="#FF1E38"/><rect x="715.4" y="60" width="100.6" height="7" fill="#FFFFFF"/>
+  <rect x="448.0" y="60" width="169.2" height="7" fill="#FF1E38"/><rect x="617.2" y="60" width="156.8" height="7" fill="#FFFFFF"/><rect x="774.1" y="60" width="21.0" height="7" fill="#B8142A"/><rect x="795.0" y="60" width="9.7" height="7" fill="#FF6B7B"/><rect x="804.7" y="60" width="11.3" height="7" fill="#7A0D1C"/>
   
         <rect x="448" y="89" width="8" height="8" fill="#FF1E38"/>
-        <text x="463" y="98" fill="#F2F2F2" font-size="12" font-weight="bold" font-family="monospace">C#</text>
-        <text x="816" y="98" fill="#FF1E38" font-size="12" font-weight="bold" text-anchor="end" font-family="monospace">73%</text>
+        <text x="463" y="98" fill="#F2F2F2" font-size="12" font-weight="bold" font-family="monospace">TYPESCRIPT</text>
+        <text x="816" y="98" fill="#FF1E38" font-size="12" font-weight="bold" text-anchor="end" font-family="monospace">46%</text>
         <rect x="448" y="106" width="368" height="6" fill="#1A090D"/>
-        <rect x="448" y="106" width="267.4" height="6" fill="#FF1E38"/>
+        <rect x="448" y="106" width="169.2" height="6" fill="#FF1E38"/>
         
         <rect x="448" y="128" width="8" height="8" fill="#FFFFFF"/>
-        <text x="463" y="137" fill="#F2F2F2" font-size="12" font-weight="bold" font-family="monospace">PYTHON</text>
-        <text x="816" y="137" fill="#FF1E38" font-size="12" font-weight="bold" text-anchor="end" font-family="monospace">27%</text>
+        <text x="463" y="137" fill="#F2F2F2" font-size="12" font-weight="bold" font-family="monospace">HTML</text>
+        <text x="816" y="137" fill="#FF1E38" font-size="12" font-weight="bold" text-anchor="end" font-family="monospace">43%</text>
         <rect x="448" y="145" width="368" height="6" fill="#1A090D"/>
-        <rect x="448" y="145" width="100.6" height="6" fill="#FFFFFF"/>
+        <rect x="448" y="145" width="156.8" height="6" fill="#FFFFFF"/>
+        
+        <rect x="448" y="167" width="8" height="8" fill="#B8142A"/>
+        <text x="463" y="176" fill="#F2F2F2" font-size="12" font-weight="bold" font-family="monospace">C#</text>
+        <text x="816" y="176" fill="#FF1E38" font-size="12" font-weight="bold" text-anchor="end" font-family="monospace">5.7%</text>
+        <rect x="448" y="184" width="368" height="6" fill="#1A090D"/>
+        <rect x="448" y="184" width="21.0" height="6" fill="#B8142A"/>
+        
+        <rect x="448" y="206" width="8" height="8" fill="#FF6B7B"/>
+        <text x="463" y="215" fill="#F2F2F2" font-size="12" font-weight="bold" font-family="monospace">PLPGSQL</text>
+        <text x="816" y="215" fill="#FF1E38" font-size="12" font-weight="bold" text-anchor="end" font-family="monospace">2.6%</text>
+        <rect x="448" y="223" width="368" height="6" fill="#1A090D"/>
+        <rect x="448" y="223" width="9.7" height="6" fill="#FF6B7B"/>
+        
+        <rect x="448" y="245" width="8" height="8" fill="#7A0D1C"/>
+        <text x="463" y="254" fill="#F2F2F2" font-size="12" font-weight="bold" font-family="monospace">PYTHON</text>
+        <text x="816" y="254" fill="#FF1E38" font-size="12" font-weight="bold" text-anchor="end" font-family="monospace">2.0%</text>
+        <rect x="448" y="262" width="368" height="6" fill="#1A090D"/>
+        <rect x="448" y="262" width="7.5" height="6" fill="#7A0D1C"/>
         
 
-  <text x="448" y="308" fill="#7A7A7A" font-size="10" font-family="monospace">ATUALIZADO EM 2026-12-17 // AUTO-SYNC</text>
+  <text x="448" y="308" fill="#7A7A7A" font-size="10" font-family="monospace">ATUALIZADO EM 2026-12-18 // AUTO-SYNC</text>
 
   <rect x="16" y="336" width="818" height="88" fill="#0C0708" stroke="#FF1E38" stroke-opacity="0.55" stroke-width="1.2"/>
   <path d="M16 352 L16 336 L32 336 M818 336 L834 336 L834 352 M16 408 L16 424 L32 424 M818 424 L834 424 L834 408" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
@@ -60,10 +78,10 @@
   <line x1="630" y1="350" x2="630" y2="410" stroke="#2E0C12" stroke-width="1"/>
 
   <text x="38" y="364" fill="#9E9E9E" font-size="11" font-family="monospace">REPOSITORIOS</text>
-  <text x="38" y="402" fill="#FFFFFF" font-size="26" font-weight="bold" font-family="monospace">02</text>
+  <text x="38" y="402" fill="#FFFFFF" font-size="26" font-weight="bold" font-family="monospace">05</text>
 
   <text x="242" y="364" fill="#9E9E9E" font-size="11" font-family="monospace">COMMITS (ULTIMO ANO)</text>
-  <text x="242" y="402" fill="#FF1E38" font-size="26" font-weight="bold" font-family="monospace">31</text>
+  <text x="242" y="402" fill="#FF1E38" font-size="26" font-weight="bold" font-family="monospace">36</text>
 
   <text x="447" y="364" fill="#9E9E9E" font-size="11" font-family="monospace">PULL REQUESTS</text>
   <text x="447" y="402" fill="#FFFFFF" font-size="26" font-weight="bold" font-family="monospace">00</text>
